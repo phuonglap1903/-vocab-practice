@@ -1,0 +1,28 @@
+{
+  "backupDate": "2026-12-27",
+  "source": "index.html :: VOCAB",
+  "note": "Sao lưu 20 từ vựng cũ trước khi thay thế bằng danh sách 20 từ mới.",
+  "count": 20,
+  "vocab": [
+    {"id":1,"en":"Personality","ipa":"/ˌpɜː.sənˈæl.ə.ti/","vi":"tính cách","zhT":"個性","py":"gèxìng","ex":"She has a friendly personality.","exVi":"Cô ấy có tính cách thân thiện."},
+    {"id":2,"en":"Anxiety","ipa":"/æŋˈzaɪ.ə.ti/","vi":"lo lắng, bất an","zhT":"焦慮、不安","py":"jiāolǜ","ex":"He felt anxiety before the interview.","exVi":"Anh ấy cảm thấy lo lắng trước buổi phỏng vấn."},
+    {"id":3,"en":"Benefit","ipa":"/ˈben.ɪ.fɪt/","vi":"lợi ích, lợi thế","zhT":"利益；好處","py":"hǎochù","ex":"Exercise has many health benefits.","exVi":"Tập thể dục có nhiều lợi ích cho sức khỏe."},
+    {"id":4,"en":"Punctual","ipa":"/ˈpʌŋk.tʃu.əl/","vi":"đúng giờ","zhT":"準時的","py":"zhǔnshí","ex":"Please be punctual for class.","exVi":"Vui lòng đến lớp đúng giờ."},
+    {"id":5,"en":"Purchase","ipa":"/ˈpɜː.tʃəs/","vi":"mua, sự mua hàng","zhT":"購買","py":"gòumǎi","ex":"I want to purchase a new phone.","exVi":"Tôi muốn mua một chiếc điện thoại mới."},
+    {"id":6,"en":"Fascinating","ipa":"/ˈfæs.ɪ.neɪ.tɪŋ/","vi":"hấp dẫn, mê hoặc","zhT":"迷人的","py":"mí rén de","ex":"The book is fascinating.","exVi":"Cuốn sách rất hấp dẫn."},
+    {"id":7,"en":"Salary","ipa":"/ˈsæl.ər.i/","vi":"lương, tiền lương","zhT":"薪水","py":"xīnshuǐ","ex":"The job offers a good salary.","exVi":"Công việc này có mức lương tốt."},
+    {"id":8,"en":"Jot down","ipa":"/ˌdʒɒt ˈdaʊn/","vi":"ghi nhanh, ghi chép vội","zhT":"草草記下","py":"jìxià","ex":"Jot down the important points.","exVi":"Hãy ghi nhanh những điểm quan trọng."},
+    {"id":9,"en":"Streaming","ipa":"/ˈstriː.mɪŋ/","vi":"truyền phát trực tuyến, livestream","zhT":"線上串流與直播","py":"liúméitǐ; zhíbō","ex":"Streaming is popular around the world.","exVi":"Phát trực tuyến rất phổ biến trên thế giới."},
+    {"id":10,"en":"Sincere","ipa":"/sɪnˈsɪər/","vi":"chân thành, thật lòng","zhT":"真誠的","py":"zhēnchéng de","ex":"Please accept my sincere thanks.","exVi":"Xin hãy nhận lời cảm ơn chân thành của tôi."},
+    {"id":11,"en":"Resume","ipa":"/ˈrez.ə.meɪ/","vi":"sơ yếu lý lịch, CV","zhT":"履歷表或簡歷","py":"jiǎnlì","ex":"She sent her resume to the company.","exVi":"Cô ấy gửi CV cho công ty."},
+    {"id":12,"en":"Binge","ipa":"/bɪndʒ/","vi":"xem/nghe liên tục; tận hưởng thỏa thích","zhT":"盡情享用","py":"jìnqíng xiǎngyòng; liánxù guānkàn","ex":"They binge-watched the whole series.","exVi":"Họ xem liên tục cả bộ phim."},
+    {"id":13,"en":"Requirement","ipa":"/rɪˈkwaɪər.mənt/","vi":"điều kiện cần thiết, yêu cầu","zhT":"必要條件","py":"bìyào tiáojiàn","ex":"Experience is a requirement for this job.","exVi":"Kinh nghiệm là điều kiện cần thiết cho công việc này."},
+    {"id":14,"en":"Aisle","ipa":"/aɪl/","vi":"lối đi, hành lang giữa các dãy","zhT":"走道","py":"zǒudào","ex":"Our seats are next to the aisle.","exVi":"Chỗ ngồi của chúng tôi ở cạnh lối đi."},
+    {"id":15,"en":"Strict","ipa":"/strɪkt/","vi":"nghiêm khắc, nghiêm ngặt","zhT":"嚴格的；嚴厲的","py":"yángé de","ex":"Our teacher is strict but fair.","exVi":"Giáo viên của chúng tôi nghiêm khắc nhưng công bằng."},
+    {"id":16,"en":"Conservative","ipa":"/kənˈsɜː.və.tɪv/","vi":"bảo thủ, thận trọng","zhT":"保守的；謹慎的","py":"bǎoshǒu de; jǐnshèn de","ex":"He is conservative about spending money.","exVi":"Anh ấy thận trọng trong việc tiêu tiền."},
+    {"id":17,"en":"Interviewer","ipa":"/ˈɪn.tə.vjuː.ər/","vi":"người phỏng vấn","zhT":"面試官","py":"miànshìguān","ex":"The interviewer asked about my experience.","exVi":"Người phỏng vấn hỏi về kinh nghiệm của tôi."},
+    {"id":18,"en":"Desire","ipa":"/dɪˈzaɪər/","vi":"mong muốn, khao khát","zhT":"渴望","py":"kěwàng","ex":"She has a desire to improve her English.","exVi":"Cô ấy có mong muốn cải thiện tiếng Anh."},
+    {"id":19,"en":"Candidate","ipa":"/ˈkæn.dɪ.dət/","vi":"ứng viên, người dự tuyển","zhT":"應徵者","py":"yìngpìnzhě","ex":"Each candidate will meet the manager.","exVi":"Mỗi ứng viên sẽ gặp người quản lý."},
+    {"id":20,"en":"Adopt","ipa":"/əˈdɒpt/","vi":"nhận nuôi; tiếp nhận, áp dụng","zhT":"收養","py":"shōuyǎng; cǎiyòng","ex":"The school adopted a new teaching method.","exVi":"Trường đã áp dụng một phương pháp giảng dạy mới."}
+  ]
+}

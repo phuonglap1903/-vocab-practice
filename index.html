@@ -27,44 +27,47 @@
 <script>
 /* Tách dữ liệu từ vựng khỏi phần giao diện: chỉnh sửa tại mảng VOCAB. */
 const VOCAB=[
-["Personality","/ˌpɜː.sənˈæl.ə.ti/","tính cách","個性","gèxìng","She has a friendly personality.","Cô ấy có tính cách thân thiện."],
-["Anxiety","/æŋˈzaɪ.ə.ti/","lo lắng, bất an","焦慮、不安","jiāolǜ","He felt anxiety before the interview.","Anh ấy cảm thấy lo lắng trước buổi phỏng vấn."],
-["Benefit","/ˈben.ɪ.fɪt/","lợi ích, lợi thế","利益；好處","hǎochù","Exercise has many health benefits.","Tập thể dục có nhiều lợi ích cho sức khỏe."],
-["Punctual","/ˈpʌŋk.tʃu.əl/","đúng giờ","準時的","zhǔnshí","Please be punctual for class.","Vui lòng đến lớp đúng giờ."],
-["Purchase","/ˈpɜː.tʃəs/","mua, sự mua hàng","購買","gòumǎi","I want to purchase a new phone.","Tôi muốn mua một chiếc điện thoại mới."],
-["Fascinating","/ˈfæs.ɪ.neɪ.tɪŋ/","hấp dẫn, mê hoặc","迷人的","mí rén de","The book is fascinating.","Cuốn sách rất hấp dẫn."],
-["Salary","/ˈsæl.ər.i/","lương, tiền lương","薪水","xīnshuǐ","The job offers a good salary.","Công việc này có mức lương tốt."],
-["Jot down","/ˌdʒɒt ˈdaʊn/","ghi nhanh, ghi chép vội","草草記下","jìxià","Jot down the important points.","Hãy ghi nhanh những điểm quan trọng."],
-["Streaming","/ˈstriː.mɪŋ/","truyền phát trực tuyến, livestream","線上串流與直播","liúméitǐ; zhíbō","Streaming is popular around the world.","Phát trực tuyến rất phổ biến trên thế giới."],
-["Sincere","/sɪnˈsɪər/","chân thành, thật lòng","真誠的","zhēnchéng de","Please accept my sincere thanks.","Xin hãy nhận lời cảm ơn chân thành của tôi."],
-["Resume","/ˈrez.ə.meɪ/","sơ yếu lý lịch, CV","履歷表或簡歷","jiǎnlì","She sent her resume to the company.","Cô ấy gửi CV cho công ty."],
-["Binge","/bɪndʒ/","xem/nghe liên tục; tận hưởng thỏa thích","盡情享用","jìnqíng xiǎngyòng; liánxù guānkàn","They binge-watched the whole series.","Họ xem liên tục cả bộ phim."],
-["Requirement","/rɪˈkwaɪər.mənt/","điều kiện cần thiết, yêu cầu","必要條件","bìyào tiáojiàn","Experience is a requirement for this job.","Kinh nghiệm là điều kiện cần thiết cho công việc này."],
-["Aisle","/aɪl/","lối đi, hành lang giữa các dãy","走道","zǒudào","Our seats are next to the aisle.","Chỗ ngồi của chúng tôi ở cạnh lối đi."],
-["Strict","/strɪkt/","nghiêm khắc, nghiêm ngặt","嚴格的；嚴厲的","yángé de","Our teacher is strict but fair.","Giáo viên của chúng tôi nghiêm khắc nhưng công bằng."],
-["Conservative","/kənˈsɜː.və.tɪv/","bảo thủ, thận trọng","保守的；謹慎的","bǎoshǒu de; jǐnshèn de","He is conservative about spending money.","Anh ấy thận trọng trong việc tiêu tiền."],
-["Interviewer","/ˈɪn.tə.vjuː.ər/","người phỏng vấn","面試官","miànshìguān","The interviewer asked about my experience.","Người phỏng vấn hỏi về kinh nghiệm của tôi."],
-["Desire","/dɪˈzaɪər/","mong muốn, khao khát","渴望","kěwàng","She has a desire to improve her English.","Cô ấy có mong muốn cải thiện tiếng Anh."],
-["Candidate","/ˈkæn.dɪ.dət/","ứng viên, người dự tuyển","應徵者","yìngpìnzhě","Each candidate will meet the manager.","Mỗi ứng viên sẽ gặp người quản lý."],
-["Adopt","/əˈdɒpt/","nhận nuôi; tiếp nhận, áp dụng","收養","shōuyǎng; cǎiyòng","The school adopted a new teaching method.","Trường đã áp dụng một phương pháp giảng dạy mới."]
-].map((a,i)=>({id:i+1,en:a[0],ipa:a[1],vi:a[2],zhT:a[3],py:a[4],ex:a[5],exVi:a[6]}));
+{id:4,en:"punctual",ipa:"/ˈpʌŋk.tʃu.əl/",vi:"đúng giờ",zhT:"準時",py:"zhǔnshí",ex:"Please be punctual for the interview.",exVi:"Vui lòng đến đúng giờ cho buổi phỏng vấn."},
+{id:7,en:"salary",ipa:"/ˈsæl.ər.i/",vi:"tiền lương",zhT:"薪水",py:"xīnshuǐ",ex:"The job offers a competitive salary.",exVi:"Công việc này có mức lương cạnh tranh."},
+{id:11,en:"resume",ipa:"/ˈrez.ə.meɪ/",vi:"sơ yếu lý lịch / CV",zhT:"履歷",py:"lǚlì",ex:"She sent her resume to the hotel manager.",exVi:"Cô ấy gửi sơ yếu lý lịch cho quản lý khách sạn."},
+{id:17,en:"interviewer",ipa:"/ˈɪn.tə.vjuː.ər/",vi:"người phỏng vấn",zhT:"面試官",py:"miànshìguān",ex:"The interviewer asked about my experience.",exVi:"Người phỏng vấn hỏi về kinh nghiệm của tôi."},
+{id:21,en:"errand",ipa:"/ˈer.ənd/",vi:"việc vặt",zhT:"跑腿 / 差事",py:"pǎotuǐ / chāishì",ex:"I have a few errands to run before check-in.",exVi:"Tôi có vài việc vặt cần làm trước khi nhận phòng."},
+{id:22,en:"bellhop",ipa:"/ˈbel.hɒp/",vi:"nhân viên mang hành lý",zhT:"行李員",py:"xínglǐyuán",ex:"The bellhop carried our luggage to the room.",exVi:"Nhân viên mang hành lý đã đưa túi đồ của chúng tôi lên phòng."},
+{id:23,en:"reservation",ipa:"/ˌrez.əˈveɪ.ʃən/",vi:"đặt trước / đặt phòng",zhT:"預約 / 訂房",py:"yùyuē / dìngfáng",ex:"I made a reservation for two nights.",exVi:"Tôi đã đặt phòng hai đêm."},
+{id:24,en:"charge",ipa:"/tʃɑːdʒ/",vi:"tính phí / khoản phí",zhT:"收費 / 費用",py:"shōufèi / fèiyòng",ex:"The hotel will charge a fee for late check-out.",exVi:"Khách sạn sẽ tính phí nếu trả phòng trễ."},
+{id:25,en:"deposit",ipa:"/ˈdep.ə.zɪt/",vi:"tiền đặt cọc",zhT:"押金 / 訂金",py:"yājīn / dìngjīn",ex:"You need to pay a deposit when you check in.",exVi:"Bạn cần nộp tiền đặt cọc khi nhận phòng."},
+{id:26,en:"crib",ipa:"/krɪb/",vi:"cũi em bé",zhT:"嬰兒床",py:"yīng'érchuáng",ex:"We requested a crib for the baby.",exVi:"Chúng tôi yêu cầu một cái cũi em bé."},
+{id:19,en:"candidate",ipa:"/ˈkæn.dɪ.dət/",vi:"ứng viên",zhT:"應徵者 / 候選人",py:"yìngzhēngzhě / hòuxuǎnrén",ex:"Each candidate will meet the manager.",exVi:"Mỗi ứng viên sẽ gặp người quản lý."},
+{id:13,en:"requirement",ipa:"/rɪˈkwaɪər.mənt/",vi:"yêu cầu / điều kiện",zhT:"要求 / 條件",py:"yāoqiú / tiáojiàn",ex:"Fluency in English is a requirement for this job.",exVi:"Thành thạo tiếng Anh là yêu cầu cho công việc này."},
+{id:27,en:"housekeeping",ipa:"/ˈhaʊs.kiː.pɪŋ/",vi:"bộ phận buồng phòng",zhT:"房務部 / 客房清潔",py:"fángwùbù / kèfáng qīngjié",ex:"Housekeeping will clean the room in the morning.",exVi:"Bộ phận buồng phòng sẽ dọn phòng vào buổi sáng."},
+{id:3,en:"benefit",ipa:"/ˈben.ɪ.fɪt/",vi:"phúc lợi / lợi ích",zhT:"福利 / 好處",py:"fúlì / hǎochù",ex:"Employees receive health insurance as a benefit.",exVi:"Nhân viên được hưởng bảo hiểm y tế như một phúc lợi."},
+{id:28,en:"by accident",ipa:"/baɪ ˈæk.sɪ.dənt/",vi:"vô tình / tình cờ",zhT:"意外地 / 不小心",py:"yìwàidì / bù xiǎoxīn",ex:"I booked the wrong dates by accident.",exVi:"Tôi vô tình đặt nhầm ngày."},
+{id:8,en:"jot down",ipa:"/ˌdʒɒt ˈdaʊn/",vi:"ghi nhanh lại",zhT:"記下 / 簡記",py:"jìxià / jiǎnjì",ex:"Jot down the room number before you forget.",exVi:"Hãy ghi nhanh số phòng trước khi quên."},
+{id:29,en:"anticipate",ipa:"/ænˈtɪs.ɪ.peɪt/",vi:"dự đoán / lường trước",zhT:"預期 / 預料",py:"yùqí / yùliào",ex:"We anticipate a busy weekend at the hotel.",exVi:"Chúng tôi dự đoán cuối tuần khách sạn sẽ đông."},
+{id:30,en:"check out",ipa:"/ˌtʃek ˈaʊt/",vi:"trả phòng khách sạn",zhT:"退房",py:"tuìfáng",ex:"Please check out before noon.",exVi:"Vui lòng trả phòng trước buổi trưa."},
+{id:31,en:"hair dryer",ipa:"/ˈheə ˌdraɪ.ər/",vi:"máy sấy tóc",zhT:"吹風機",py:"chuīfēngjī",ex:"A hair dryer is available in the bathroom.",exVi:"Có máy sấy tóc trong phòng tắm."},
+{id:32,en:"Hotel Information",ipa:"/həʊˈtel ˌɪn.fəˈmeɪ.ʃən/",vi:"thông tin khách sạn",zhT:"飯店資訊",py:"fàndiàn zīxùn",ex:"You can find the Wi-Fi password in the Hotel Information guide.",exVi:"Bạn có thể tìm mật khẩu Wi-Fi trong sổ thông tin khách sạn."}
+];
 const $=id=>document.getElementById(id), STORE="vocabflow-v2";
 let state;try{state=JSON.parse(localStorage.getItem(STORE))||null}catch(e){state=null}
 if(!state)state={learned:[],correct:0,wrong:0,review:[],history:[]};
+const validIds=new Set(VOCAB.map(w=>w.id));
+state.learned=(state.learned||[]).filter(id=>validIds.has(id));
+state.review=(state.review||[]).filter(id=>validIds.has(id));
 const save=()=>localStorage.setItem(STORE,JSON.stringify(state)), shuffle=a=>[...a].sort(()=>Math.random()-.5);
 let li=0,ti=0,qi=0,qa=false,exam=[],ei=0,score=0,ea=false,examMode=4;
 function stats(){let n=state.correct+state.wrong,p=n?Math.round(state.correct/n*100):0;return `<div class="stat"><small>Từ đã học</small><strong>${state.learned.length}/20</strong></div><div class="stat"><small>Trả lời đúng</small><strong>${state.correct}</strong></div><div class="stat"><small>Trả lời sai</small><strong>${state.wrong}</strong></div><div class="stat"><small>Chính xác</small><strong>${p}%</strong></div>`}
 function renderHome(){$("homeStats").innerHTML=stats();$("progressText").textContent=state.learned.length+"/20 từ";$("homeBar").style.width=state.learned.length*5+"%";$("recent").innerHTML=state.history.length?state.history.slice(-4).reverse().map(x=>`<p>${x.date} · ${x.name} · ${x.score}</p>`).join(""):"Chưa có lịch sử học."}
 function go(id){document.querySelectorAll(".page").forEach(x=>x.classList.add("hidden"));$(id).classList.remove("hidden");document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="home")renderHome();if(id==="list")renderList();if(id==="learn")renderLearn();if(id==="type")renderType();if(id==="quiz")renderQuiz();if(id==="stats")renderStats()}
 document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>go(b.dataset.page));document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
-function renderList(){$("words").innerHTML=VOCAB.map((w,i)=>`<button class="word" data-i="${i}"><strong>${w.id}. ${w.en}</strong><small>${w.vi} · ${w.zhT}</small></button>`).join("");document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{li=+b.dataset.i;go("learn")})}
+function renderList(){$("words").innerHTML=VOCAB.map((w,i)=>`<button class="word" data-i="${i}"><strong>${i+1}. ${w.en}</strong><small>${w.vi} · ${w.zhT}</small></button>`).join("");document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{li=+b.dataset.i;go("learn")})}
 function speak(t){if(!window.speechSynthesis){alert("Trình duyệt không hỗ trợ đọc văn bản.");return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang="en-US";speechSynthesis.speak(u)}
 function card(w){return `<div class="bigword">${w.en}</div><div class="ipa">${w.ipa}</div><p class="meaning">${w.vi}</p><div class="detail"><b>繁體中文:</b> ${w.zhT}<br><b>Pinyin:</b> ${w.py}</div><div class="example"><b>Ví dụ:</b> ${w.ex}<br><span class="muted">${w.exVi}</span></div><button class="secondary" onclick="speak('${w.en.replace(/'/g,"\\'")}')">🔊 Nghe phát âm</button>`}
 function renderLearn(){let w=VOCAB[li];$("learnCount").textContent=`${li+1}/20`;$("learnBar").style.width=(li+1)*5+"%";$("learnCard").innerHTML=card(w);$("prev").disabled=li===0;$("next").disabled=li===19;$("mark").textContent=state.learned.includes(w.id)?"Đã đánh dấu ✓":"Đánh dấu đã học ✓"}
 $("prev").onclick=()=>{li--;renderLearn()};$("next").onclick=()=>{li++;renderLearn()};$("mark").onclick=()=>{let id=VOCAB[li].id;if(!state.learned.includes(id))state.learned.push(id);save();renderLearn();renderHome()};
 function record(ok,id){if(ok){state.correct++;if(!state.learned.includes(id))state.learned.push(id);state.review=state.review.filter(x=>x!==id)}else{state.wrong++;if(!state.review.includes(id))state.review.push(id)}save()}
 function renderType(){let w=VOCAB[ti];$("typeCount").textContent=`${ti+1}/20`;$("typeBar").style.width=(ti+1)*5+"%";$("typePrompt").innerHTML=`<div class="bigword">${w.en}</div><p class="muted">Hãy nhập nghĩa tiếng Trung phồn thể tương ứng.</p>`;$("answer").value="";$("answer").disabled=false;$("check").disabled=false;$("typeNext").disabled=true;$("typeFeedback").innerHTML=""}
-function checkType(){if($("answer").disabled)return;let w=VOCAB[ti],v=$("answer").value.trim().toLowerCase();if(!v)return;let ok=v.replace(/\s/g,"")===w.zhT.replace(/\s/g,"");record(ok,w.id);$("answer").disabled=true;$("check").disabled=true;$("typeNext").disabled=false;$("typeFeedback").innerHTML=`<div class="feedback ${ok?"good":"bad"}"><b>${ok?"Chính xác!":"Chưa chính xác."}</b> ${ok?"Bạn viết đúng từ.":`Đáp án đúng là ${w.zhT}. Hãy đối chiếu chữ phồn thể trong bảng.`}</div>`;renderHome()}
+function checkType(){if($("answer").disabled)return;let w=VOCAB[ti],v=$("answer").value.trim().toLowerCase();if(!v)return;let ok=w.zhT.split("/").map(s=>s.trim().toLowerCase().replace(/\s/g,"")).includes(v.replace(/\s/g,""));record(ok,w.id);$("answer").disabled=true;$("check").disabled=true;$("typeNext").disabled=false;$("typeFeedback").innerHTML=`<div class="feedback ${ok?"good":"bad"}"><b>${ok?"Chính xác!":"Chưa chính xác."}</b> ${ok?"Bạn viết đúng từ.":`Đáp án đúng là ${w.zhT}. Hãy đối chiếu chữ phồn thể trong bảng.`}</div>`;renderHome()}
 $("check").onclick=checkType;$("answer").onkeydown=e=>{if(e.key==="Enter")checkType()};$("retry").onclick=renderType;$("typeNext").onclick=()=>{ti=(ti+1)%20;renderType()};
 function options(w,n=4){return shuffle([w,...shuffle(VOCAB.filter(x=>x.id!==w.id)).slice(0,n-1)])}
 function runChoice(w,container,feedback,advance,n=4){let opts=options(w,n);$(container).classList.toggle("options-20",n>4);$(container).innerHTML=opts.map(x=>`<button class="option" data-choice="${x.id}">${x.zhT}</button>`).join("");$(feedback).innerHTML="";advance.disabled=true;let answered=false;document.querySelectorAll(`#${container} [data-choice]`).forEach(b=>b.onclick=()=>{if(answered)return;answered=true;let ok=+b.dataset.choice===w.id;record(ok,w.id);$(feedback).innerHTML=`<div class="feedback ${ok?"good":"bad"}"><b>${ok?"Đúng!":"Chưa đúng."}</b> Đáp án phồn thể: <b>${w.zhT}</b> · Nghĩa tiếng Việt: ${w.vi}<br>${w.ex}<br>${w.exVi}${ok?"":`<br>Hãy thêm từ này vào danh sách ôn tập.`}</div>`;if(container==="testOptions"&&ok)score++;document.querySelectorAll(`#${container} button`).forEach(x=>x.disabled=true);advance.disabled=false;renderHome()})}
